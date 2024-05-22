@@ -1,9 +1,10 @@
 import { defineConfig } from "tsup";
 
 export default defineConfig({
-  entry: ["src/index.ts"],
+  entry: ["src/index.tsx"],
   format: ["cjs"],
   dts: true,
   clean: true,
+  external: ["@htmldocs/render"]
 });
 
