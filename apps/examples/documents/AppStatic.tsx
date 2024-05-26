@@ -1,6 +1,7 @@
 import { Document, Head, Page, Spacer } from "@htmldocs/react";
 import clsx from "clsx";
 import { createIntl, createIntlCache } from "@formatjs/intl";
+import "~/index.css";
 
 const cache = createIntlCache();
 
